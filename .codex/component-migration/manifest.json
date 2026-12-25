@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "mode": "pilot-only",
+  "authoritativeInventory": "swaswa-component/src/build/ui/src/components/ui/*.tsx",
+  "registryManager": "shadcn CLI through swaswa-component/src/build/add-all.ts",
+  "fullManifestEnabled": false,
+  "components": [
+    {
+      "id": "button",
+      "label": "Button",
+      "kind": "shadcn-component",
+      "dependencies": [],
+      "generatorSelection": "button",
+      "sourceFiles": ["swaswa-component/src/build/ui/src/components/ui/button.tsx"],
+      "mappingFiles": ["swaswa-ui/src/build/generator/ButtonModelBuilder.mjs", "swaswa-ui/src/build/generator/swa-button-contract.json"],
+      "generatedFiles": [
+        "swaswa-ui/target/generated-sources/swa-ui/io/joshuasalcedo/swaswa/ui/button/SwaButton.java",
+        "swaswa-ui/target/generated-sources/swa-ui/io/joshuasalcedo/swaswa/ui/button/Button.java"
+      ],
+      "testClass": "io.joshuasalcedo.swaswa.ui.button.SwaButtonTest"
+    },
+    {
+      "id": "card",
+      "label": "Card composition fixture",
+      "kind": "composition-fixture",
+      "dependencies": ["button"],
+      "generatorSelection": "card",
+      "sourceFiles": [],
+      "mappingFiles": ["swaswa-ui/src/build/generator/ButtonModelBuilder.mjs"],
+      "generatedFiles": ["swaswa-ui/target/generated-sources/swa-ui/io/joshuasalcedo/swaswa/ui/card/Card.java"],
+      "testClass": "io.joshuasalcedo.swaswa.ui.card.CardCompositionTest"
+    }
+  ]
+}

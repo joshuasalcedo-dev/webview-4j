@@ -1,0 +1,23 @@
+{
+  "tsconfig": "ui/tsconfig.app.json",
+  "components": "ui/src/components/ui",
+  "out": "../main/java",
+  "package": "io.joshuasalcedo.swaswa.component.base",
+  "library": "SwaComponents",
+  "source": "swaswa-component",
+  "noChildren": [
+    "Input",
+    "Textarea",
+    "Separator",
+    "Switch",
+    "Checkbox"
+  ],
+  "taken": [
+    "../../../swaswa-ffi/src/main/java/io/joshuasalcedo/swaswa/component/base/Component.java",
+    "../../../swaswa-ffi/src/main/java/io/joshuasalcedo/swaswa/component/base/Container.java",
+    "../../../swaswa-ffi/src/main/java/io/joshuasalcedo/swaswa/html/HtmlElement.java",
+    "../../../swaswa-react/src/main/java/io/joshuasalcedo/swaswa/react/ReactElement.java"
+  ],
+  "moduleInfo": "../main/java/module-info.java",
+  "classPrefix": "Swa"
+}

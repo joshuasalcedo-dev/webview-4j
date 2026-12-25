@@ -1,0 +1,35 @@
+{
+  "out": "../../main/java",
+  "exclude": [
+    "types.tsx"
+  ],
+  "classPrefix": "Swa",
+  "library": "SwaUI",
+  "taken": [
+    "../../../../swaswa-ffi/src/main/java/io/joshuasalcedo/swaswa/component/base/Component.java",
+    "../../../../swaswa-ffi/src/main/java/io/joshuasalcedo/swaswa/component/base/Container.java",
+    "../../../../swaswa-ffi/src/main/java/io/joshuasalcedo/swaswa/html/HtmlElement.java",
+    "../../../../swaswa-react/src/main/java/io/joshuasalcedo/swaswa/react/ReactElement.java"
+  ],
+  "components": "ui/src/components/chat",
+  "source": "swaswa-component chat feature",
+  "tsconfig": "ui/tsconfig.json",
+  "package": "io.joshuasalcedo.swaswa.component",
+  "libraryPackage": "io.joshuasalcedo.swaswa.component.base",
+  "cleanSourceOnly": true,
+  "packages": {
+    "sample-messages": "chat",
+    "capabilities": "chat",
+    "chat-composer": "chat",
+    "message-bubble": "chat",
+    "chat-header": "chat",
+    "message-list": "chat",
+    "conversation-list": "chat",
+    "chat-provider": "chat",
+    "chat-details": "chat",
+    "config": "chat",
+    "chat-window": "chat",
+    "icons": "chat",
+    "sample-config": "chat"
+  }
+}

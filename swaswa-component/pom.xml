@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  swaswa-shadcn: shadcn/ui's components from Java, typed (a class per component, generated from its TypeScript props),
+  drawn by React in the page (swaswa-react). The components, their CSS and their classes are made by src/build
+  (Node/Vite build in src/build; to add a component, use shadcn's CLI in src/build/ui first) and committed.
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>io.joshuasalcedo.swaswa</groupId>
+        <artifactId>swaswa-parent</artifactId>
+        <version>0.1.1</version>
+    </parent>
+
+    <artifactId>swaswa-component</artifactId>
+    <name>swaswa-component</name>
+    <description>Swa base components, reusable controls, design presets, and UI features.</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.joshuasalcedo.swaswa</groupId>
+            <artifactId>swaswa-ui</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>io.joshuasalcedo.swaswa</groupId>
+            <artifactId>swaswa-core</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>io.joshuasalcedo.swaswa</groupId>
+            <artifactId>swaswa-react</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>io.joshuasalcedo.swaswa</groupId>
+            <artifactId>swaswa-css</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <resources>
+            <resource><directory>src/main/resources</directory></resource>
+            <resource><directory>target/generated-resources/swaswa-component</directory></resource>
+            <resource>
+                <directory>src/build/ui-feature/ui/src/components</directory>
+                <includes><include>composer-toolbar.css</include></includes>
+                <targetPath>io/joshuasalcedo/swaswa/component/chat/styles</targetPath>
+            </resource>
+        </resources>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <argLine>--enable-native-access=ALL-UNNAMED</argLine>
+                    <environmentVariables>
+                        <SWASWA_BROWSER>off</SWASWA_BROWSER>
+                    </environmentVariables>
+                    <systemPropertyVariables>
+                        <swaswa.webview.data>${project.build.directory}/webview-profile/tests</swaswa.webview.data>
+                    </systemPropertyVariables>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>
+
+
+

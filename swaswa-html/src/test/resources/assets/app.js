@@ -1,0 +1,1 @@
+window.classpathReady = true;

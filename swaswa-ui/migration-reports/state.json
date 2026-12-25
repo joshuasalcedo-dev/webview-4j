@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "components": {
+    "button": {
+      "status": "PASS",
+      "fingerprint": "3054a19c4d98104465805e8da38ee1e2c8c541f03469f3960e2a09251a8d3e2e",
+      "artifactHashes": {
+        "swaswa-ui/target/generated-sources/swa-ui/io/joshuasalcedo/swaswa/ui/button/SwaButton.java": "1a25e40b28b7751b685b3fa8d83bcdce7c83b7664799eba63a6e22d3fe84a617",
+        "swaswa-ui/target/generated-sources/swa-ui/io/joshuasalcedo/swaswa/ui/button/Button.java": "6db0bba99975babae770981383a257fc54d951b93abec4e9e6ba7a127801385f"
+      },
+      "report": {
+        "jsonPath": "S:\\src\\worktree\\swaswa\\swaswa\\swaswa-ui\\migration-reports\\2026-11-29T02-01-38-174Z-button-1.json",
+        "markdownPath": "S:\\src\\worktree\\swaswa\\swaswa\\swaswa-ui\\migration-reports\\2026-11-29T02-01-38-174Z-button-1.md"
+      }
+    },
+    "card-composition": {
+      "status": "PASS",
+      "fingerprint": "fb98fc60fd59b74587c1be4974b02e5eaef0b9e71a0830b0ebc2fc9e7c469489",
+      "artifactHashes": {
+        "swaswa-ui/target/generated-sources/swa-ui/io/joshuasalcedo/swaswa/ui/card/Card.java": "d5e59be87e600d16413bd539c7f79382a8c53773a6590c200240646ea3ddb1fa"
+      },
+      "report": {
+        "jsonPath": "S:\\src\\worktree\\swaswa\\swaswa\\swaswa-ui\\migration-reports\\2026-11-29T02-02-29-147Z-card-composition-2.json",
+        "markdownPath": "S:\\src\\worktree\\swaswa\\swaswa\\swaswa-ui\\migration-reports\\2026-11-29T02-02-29-147Z-card-composition-2.md"
+      }
+    }
+  }
+}

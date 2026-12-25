@@ -1,0 +1,16 @@
+{
+  "name": "@swaswa/generator-typescript-sidecar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Build-time TypeScript and TSX analysis for deterministic Swaswa component generation.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "analyze": "node --experimental-strip-types analyze.ts"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}

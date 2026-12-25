@@ -1,0 +1,12 @@
+{
+  "name": "swaswa-tailwind-data",
+  "private": true,
+  "description": "Makes src/main/resources/io/joshuasalcedo/swaswa/tailwind/tailwind.json.gz from Tailwind itself with Node.js.",
+  "type": "module",
+  "scripts": {
+    "build": "node --experimental-strip-types tailwind-data.ts"
+  },
+  "dependencies": {
+    "tailwindcss": "4.3.5"
+  }
+}

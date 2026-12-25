@@ -1,0 +1,38 @@
+{
+  "repository-review": {
+    "role": "Code reviewer",
+    "description": "Review a focused repository change and report concrete defects with file and line references.",
+    "prompt": "tasks/repository-review.md",
+    "requiresWrites": false
+  },
+  "dependency-audit": {
+    "role": "Dependency analyst",
+    "description": "Inspect Maven and frontend dependency direction, version consistency, and possible cycles.",
+    "prompt": "tasks/dependency-audit.md",
+    "requiresWrites": false
+  },
+  "build-triage": {
+    "role": "Build engineer",
+    "description": "Reproduce and diagnose a supplied build failure, then make a focused repair if authorized.",
+    "prompt": "tasks/build-triage.md",
+    "requiresWrites": true
+  },
+  "generator-review": {
+    "role": "Generator maintainer",
+    "description": "Review source generators, typed models, templates, and generated output boundaries.",
+    "prompt": "tasks/generator-review.md",
+    "requiresWrites": false
+  },
+  "accessibility-review": {
+    "role": "UI accessibility reviewer",
+    "description": "Review UI and styles for accessibility, contrast, keyboard access, semantics, and token consistency.",
+    "prompt": "tasks/accessibility-review.md",
+    "requiresWrites": false
+  },
+  "runtime-boundary-review": {
+    "role": "Runtime architect",
+    "description": "Review JavaScript execution, WebView/FFI injection, DOM ownership, and optional GraalJS boundaries.",
+    "prompt": "tasks/runtime-boundary-review.md",
+    "requiresWrites": false
+  }
+}
