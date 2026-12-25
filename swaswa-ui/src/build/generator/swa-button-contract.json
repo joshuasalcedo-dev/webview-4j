@@ -1,0 +1,17 @@
+{
+  "packageName": "io.joshuasalcedo.swaswa.ui.button",
+  "defaultVariant": "default",
+  "defaultSize": "default",
+  "propContractHash": "0ecb21712220d7a563408266bece6d6d76acd9e709971d028c4817ae76b175b7",
+  "types": ["button", "submit", "reset"],
+  "variants": ["default", "outline", "secondary", "ghost", "destructive", "link"],
+  "sizes": ["default", "xs", "sm", "lg", "icon", "icon-xs", "icon-sm", "icon-lg"],
+  "props": [
+    "variant", "size", "disabled", "type", "focusableWhenDisabled", "nativeButton", "autoFocus",
+    "formNoValidate", "name", "value", "form", "formAction", "formEncType", "formMethod", "formTarget",
+    "id", "title", "accessKey", "dir", "lang", "role", "slot", "part", "popover", "popoverTarget", "popoverTargetAction",
+    "tabIndex", "hidden", "inert", "aria-label", "aria-labelledby", "aria-describedby", "aria-description",
+    "aria-current", "aria-haspopup", "aria-controls", "aria-live", "aria-pressed",
+    "onFocus", "onBlur", "onClick", "onKeyDown", "onKeyUp"
+  ]
+}

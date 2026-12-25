@@ -1,0 +1,19 @@
+{
+  "tsconfig": "ui/tsconfig.app.json",
+  "components": "ui/src/components/ui",
+  "out": "../../target/generated-sources/swa-ui",
+  "package": "io.joshuasalcedo.swaswa.component.base",
+  "library": "SwaComponents",
+  "libraryPackage": "io.joshuasalcedo.swaswa.component.base",
+  "source": "swaswa-ui Shadcn base",
+  "noChildren": ["Input", "Textarea", "Separator", "Switch", "Checkbox"],
+  "exclude": ["attachment", "bubble", "code-block", "marker", "message-scroller", "message", "questionnaire", "trace", "button"],
+  "taken": [
+    "../../../swaswa-ffi/src/main/java/io/joshuasalcedo/swaswa/component/base/Component.java",
+    "../../../swaswa-ffi/src/main/java/io/joshuasalcedo/swaswa/component/base/Container.java",
+    "../../../swaswa-ffi/src/main/java/io/joshuasalcedo/swaswa/html/HtmlElement.java",
+    "../../../swaswa-react/src/main/java/io/joshuasalcedo/swaswa/react/ReactElement.java"
+  ],
+  "moduleInfo": "../../main/java/module-info.java",
+  "classPrefix": "Swa"
+}

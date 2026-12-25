@@ -1,10 +1,23 @@
+# build output: Maven's and cargo's
 target/
-**/node_modules/
 *.class
+# IDEs
 .idea/
 *.iml
 .vscode/
 .DS_Store
-.gradle/
-build/
+# secrets never go in the repository
 .env
+.env.*
+*.key
+# the built native libraries are kept (Git LFS), so they need not be rebuilt
+!swaswa-ffi/native/lib/**
+
+# npm dependencies (including build-time Tailwind and Vite packages)
+node_modules/
+
+# shadcn/ui source project: vite output
+swaswa-shadcn/src/build/ui/dist-swaswa/
+swaswa-shadcn/src/build/ui/dist/
+# swaswa-ui source project: vite output
+swaswa-ui/src/build/ui/dist-swaswa/

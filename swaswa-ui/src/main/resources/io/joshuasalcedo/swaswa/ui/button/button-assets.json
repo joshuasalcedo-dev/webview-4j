@@ -1,0 +1,7 @@
+{
+  "source": "swaswa-ui/src/build/ui/src/components/ui/button.tsx",
+  "rendering": "React server rendering at build/export time; no React runtime is included in this resource set",
+  "html": "button.html",
+  "css": "button.css",
+  "javascript": null
+}

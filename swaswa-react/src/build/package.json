@@ -1,0 +1,19 @@
+{
+  "name": "swaswa-react-runtime",
+  "private": true,
+  "description": "Builds the React runtime with Node.js and Vite. java-gen.ts generates typed Java wrappers from component props.",
+  "type": "module",
+  "scripts": {
+    "build": "node --experimental-strip-types build.ts"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "typescript": "6.0.3",
+    "vite": "^8.3.4"
+  }
+}
